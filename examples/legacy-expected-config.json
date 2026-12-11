@@ -1,0 +1,622 @@
+{
+  "version": 1,
+  "profiles": [
+    [
+      {
+        "source": "LX",
+        "player": "P1",
+        "target": "LX"
+      },
+      {
+        "source": "LY",
+        "player": "P1",
+        "target": "LY"
+      },
+      {
+        "source": "RX",
+        "player": "P1",
+        "target": "RX"
+      },
+      {
+        "source": "RY",
+        "player": "P1",
+        "target": "RY"
+      },
+      {
+        "source": "LT",
+        "player": "P1",
+        "target": "LT"
+      },
+      {
+        "source": "RT",
+        "player": "P1",
+        "target": "RT"
+      },
+      {
+        "source": "A",
+        "player": "P1",
+        "target": "A"
+      },
+      {
+        "source": "B",
+        "player": "P1",
+        "target": "B"
+      },
+      {
+        "source": "X",
+        "player": "P1",
+        "target": "X"
+      },
+      {
+        "source": "Y",
+        "player": "P1",
+        "target": "Y"
+      },
+      {
+        "source": "LB",
+        "player": "P1",
+        "target": "LB"
+      },
+      {
+        "source": "RB",
+        "player": "P1",
+        "target": "RB"
+      },
+      {
+        "source": "L3",
+        "player": "P1",
+        "target": "L3"
+      },
+      {
+        "source": "R3",
+        "player": "P1",
+        "target": "R3"
+      },
+      {
+        "source": "Up",
+        "player": "P1",
+        "target": "Up"
+      },
+      {
+        "source": "Down",
+        "player": "P1",
+        "target": "Down"
+      },
+      {
+        "source": "Left",
+        "player": "P1",
+        "target": "Left"
+      },
+      {
+        "source": "Right",
+        "player": "P1",
+        "target": "Right"
+      },
+      {
+        "source": "Start",
+        "player": "P1",
+        "target": "Start"
+      },
+      {
+        "source": "Back",
+        "player": "P1",
+        "target": "Back"
+      },
+      {
+        "source": "Guide",
+        "player": "P1",
+        "target": "Guide"
+      }
+    ],
+    [
+      {
+        "source": "LX",
+        "player": "P2",
+        "target": "LX"
+      },
+      {
+        "source": "LY",
+        "player": "P2",
+        "target": "LY"
+      },
+      {
+        "source": "RX",
+        "player": "P2",
+        "target": "RX"
+      },
+      {
+        "source": "RY",
+        "player": "P2",
+        "target": "RY"
+      },
+      {
+        "source": "LT",
+        "player": "P2",
+        "target": "LT"
+      },
+      {
+        "source": "RT",
+        "player": "P2",
+        "target": "RT"
+      },
+      {
+        "source": "A",
+        "player": "P2",
+        "target": "A"
+      },
+      {
+        "source": "B",
+        "player": "P2",
+        "target": "B"
+      },
+      {
+        "source": "X",
+        "player": "P2",
+        "target": "X"
+      },
+      {
+        "source": "Y",
+        "player": "P2",
+        "target": "Y"
+      },
+      {
+        "source": "LB",
+        "player": "P2",
+        "target": "LB"
+      },
+      {
+        "source": "RB",
+        "player": "P2",
+        "target": "RB"
+      },
+      {
+        "source": "L3",
+        "player": "P2",
+        "target": "L3"
+      },
+      {
+        "source": "R3",
+        "player": "P2",
+        "target": "R3"
+      },
+      {
+        "source": "Up",
+        "player": "P2",
+        "target": "Up"
+      },
+      {
+        "source": "Down",
+        "player": "P2",
+        "target": "Down"
+      },
+      {
+        "source": "Left",
+        "player": "P2",
+        "target": "Left"
+      },
+      {
+        "source": "Right",
+        "player": "P2",
+        "target": "Right"
+      },
+      {
+        "source": "Start",
+        "player": "P2",
+        "target": "Start"
+      },
+      {
+        "source": "Back",
+        "player": "P2",
+        "target": "Back"
+      },
+      {
+        "source": "Guide",
+        "player": "P2",
+        "target": "Guide"
+      }
+    ],
+    [
+      {
+        "source": "LX",
+        "player": "P1",
+        "target": "LX"
+      },
+      {
+        "source": "LY",
+        "player": "P1",
+        "target": "LY"
+      },
+      {
+        "source": "RX",
+        "player": "P1",
+        "target": "RX"
+      },
+      {
+        "source": "RY",
+        "player": "P1",
+        "target": "RY"
+      },
+      {
+        "source": "LT",
+        "player": "P1",
+        "target": "LT"
+      },
+      {
+        "source": "RT",
+        "player": "P1",
+        "target": "RT"
+      },
+      {
+        "source": "A",
+        "player": "P1",
+        "target": "A"
+      },
+      {
+        "source": "B",
+        "player": "P1",
+        "target": "B"
+      },
+      {
+        "source": "X",
+        "player": "P1",
+        "target": "X"
+      },
+      {
+        "source": "Y",
+        "player": "P1",
+        "target": "Y"
+      },
+      {
+        "source": "LB",
+        "player": "P1",
+        "target": "LB"
+      },
+      {
+        "source": "RB",
+        "player": "P1",
+        "target": "RB"
+      },
+      {
+        "source": "L3",
+        "player": "P1",
+        "target": "L3"
+      },
+      {
+        "source": "R3",
+        "player": "P1",
+        "target": "R3"
+      },
+      {
+        "source": "Up",
+        "player": "P1",
+        "target": "Up"
+      },
+      {
+        "source": "Down",
+        "player": "P1",
+        "target": "Down"
+      },
+      {
+        "source": "Left",
+        "player": "P1",
+        "target": "Left"
+      },
+      {
+        "source": "Right",
+        "player": "P1",
+        "target": "Right"
+      },
+      {
+        "source": "Start",
+        "player": "P1",
+        "target": "Start"
+      },
+      {
+        "source": "Back",
+        "player": "P1",
+        "target": "Back"
+      },
+      {
+        "source": "Guide",
+        "player": "P1",
+        "target": "Guide"
+      },
+      {
+        "source": "LX",
+        "player": "P2",
+        "target": "LX"
+      },
+      {
+        "source": "LY",
+        "player": "P2",
+        "target": "LY"
+      },
+      {
+        "source": "RX",
+        "player": "P2",
+        "target": "RX"
+      },
+      {
+        "source": "RY",
+        "player": "P2",
+        "target": "RY"
+      },
+      {
+        "source": "B",
+        "player": "P2",
+        "target": "B"
+      },
+      {
+        "source": "Up",
+        "player": "P2",
+        "target": "Up"
+      },
+      {
+        "source": "Down",
+        "player": "P2",
+        "target": "Down"
+      },
+      {
+        "source": "Left",
+        "player": "P2",
+        "target": "Left"
+      },
+      {
+        "source": "Right",
+        "player": "P2",
+        "target": "Right"
+      },
+      {
+        "source": "Start",
+        "player": "P2",
+        "target": "Start"
+      }
+    ],
+    [
+      {
+        "source": "LX",
+        "player": "P1",
+        "target": "LX"
+      },
+      {
+        "source": "LY",
+        "player": "P1",
+        "target": "LY"
+      },
+      {
+        "source": "RX",
+        "player": "P2",
+        "target": "LX"
+      },
+      {
+        "source": "RY",
+        "player": "P2",
+        "target": "LY"
+      },
+      {
+        "source": "LT",
+        "player": "P1",
+        "target": "LT"
+      },
+      {
+        "source": "RT",
+        "player": "P2",
+        "target": "RT"
+      },
+      {
+        "source": "A",
+        "player": "P2",
+        "target": "A"
+      },
+      {
+        "source": "B",
+        "player": "P2",
+        "target": "B"
+      },
+      {
+        "source": "X",
+        "player": "P2",
+        "target": "X"
+      },
+      {
+        "source": "Y",
+        "player": "P2",
+        "target": "Y"
+      },
+      {
+        "source": "LB",
+        "player": "P1",
+        "target": "LB"
+      },
+      {
+        "source": "RB",
+        "player": "P2",
+        "target": "RB"
+      },
+      {
+        "source": "L3",
+        "player": "P1",
+        "target": "L3"
+      },
+      {
+        "source": "R3",
+        "player": "P2",
+        "target": "L3"
+      },
+      {
+        "source": "Up",
+        "player": "P1",
+        "target": "Up"
+      },
+      {
+        "source": "Down",
+        "player": "P1",
+        "target": "Down"
+      },
+      {
+        "source": "Left",
+        "player": "P1",
+        "target": "Left"
+      },
+      {
+        "source": "Right",
+        "player": "P1",
+        "target": "Right"
+      },
+      {
+        "source": "Start",
+        "player": "P1",
+        "target": "Start"
+      },
+      {
+        "source": "Back",
+        "player": "P2",
+        "target": "Back"
+      },
+      {
+        "source": "Guide",
+        "player": "P1",
+        "target": "Guide"
+      }
+    ]
+  ],
+  "secondary_profiles": [
+    [],
+    [],
+    [],
+    []
+  ],
+  "cycle_button": "Guide",
+  "mute_p1": "RB",
+  "mute_p2": "LB",
+  "mute_p1_extra": [],
+  "mute_p2_extra": [],
+  "poll_hz": 250,
+  "primary_calibration": {
+    "stick_deadzone": [
+      0,
+      0
+    ],
+    "stick_gain": [
+      100,
+      100
+    ],
+    "trigger_deadzone": [
+      0,
+      0
+    ],
+    "invert": [
+      false,
+      false,
+      false,
+      false
+    ]
+  },
+  "secondary_calibration": {
+    "stick_deadzone": [
+      0,
+      0
+    ],
+    "stick_gain": [
+      100,
+      100
+    ],
+    "trigger_deadzone": [
+      0,
+      0
+    ],
+    "invert": [
+      false,
+      false,
+      false,
+      false
+    ]
+  },
+  "consume_mute_buttons": false,
+  "raw_maps": [
+    {
+      "name": "controller (xbox one for windows)",
+      "axes": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "invert_y": [
+        true,
+        true
+      ],
+      "buttons": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        8,
+        9,
+        null,
+        null,
+        null,
+        null,
+        7,
+        6,
+        11
+      ],
+      "trigger_buttons": [
+        null,
+        null
+      ],
+      "trigger_positive": [
+        false,
+        false
+      ]
+    },
+    {
+      "name": "dualsense",
+      "axes": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "invert_y": [
+        true,
+        true
+      ],
+      "buttons": [
+        0,
+        1,
+        2,
+        3,
+        9,
+        10,
+        7,
+        8,
+        11,
+        12,
+        13,
+        14,
+        6,
+        4,
+        15
+      ],
+      "trigger_buttons": [
+        null,
+        null
+      ],
+      "trigger_positive": [
+        false,
+        false
+      ]
+    }
+  ],
+  "raw_primary": null,
+  "raw_secondary": null,
+  "rumble_enabled": false,
+  "rumble_strength": 100
+}

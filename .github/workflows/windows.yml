@@ -1,0 +1,40 @@
+name: Windows build
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  windows-x64:
+    runs-on: windows-2025
+    steps:
+      - uses: actions/checkout@v4
+      - uses: dtolnay/rust-toolchain@stable
+        with:
+          targets: x86_64-pc-windows-msvc
+      - uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: 10.0.x
+      - name: Resolve dependencies, test and build
+        shell: pwsh
+        run: ./scripts/build-windows.ps1
+      - name: Test desktop protocol and device selection
+        shell: pwsh
+        run: cargo test --locked --workspace --target x86_64-pc-windows-msvc
+      - name: Smoke-test worker IPC (no driver)
+        shell: pwsh
+        run: ./scripts/smoke-ipc.ps1
+      - name: Release smoke checks
+        run: python scripts/smoke-release.py dist/portable_joy.exe
+      - name: Package portable executable
+        shell: pwsh
+        run: ./scripts/package-windows.ps1
+      - name: Upload Windows executable and resolved lockfile
+        uses: actions/upload-artifact@v4
+        with:
+          name: portable-joy-0.9.5-windows-x64
+          path: |
+            dist/**
+            Cargo.lock
+          if-no-files-found: error

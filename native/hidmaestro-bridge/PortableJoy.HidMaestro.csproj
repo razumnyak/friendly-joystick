@@ -1,0 +1,18 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net10.0-windows10.0.26100.0</TargetFramework>
+    <AssemblyName>portable_joy_hidmaestro</AssemblyName>
+    <OutputType>Library</OutputType>
+    <PublishAot>true</PublishAot>
+    <NativeLib>Shared</NativeLib>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+  </PropertyGroup>
+  <Target Name="CheckSdk" BeforeTargets="ResolveReferences">
+    <Error Condition="'$(HidMaestroSdk)' == '' Or !Exists('$(HidMaestroSdk)')" Text="Pass -p:HidMaestroSdk=absolute-path-to-HIDMaestro.Core.dll" />
+  </Target>
+  <ItemGroup>
+    <Reference Include="HIDMaestro.Core"><HintPath>$(HidMaestroSdk)</HintPath><Private>true</Private></Reference>
+  </ItemGroup>
+</Project>

@@ -1,0 +1,39 @@
+name: macOS experimental build
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  macos:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [macos-15, macos-15-intel]
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: dtolnay/rust-toolchain@stable
+      - name: Test feedback store
+        run: |
+          swiftc native/macos/FeedbackStore.swift native/macos/tests/FeedbackStoreTests.swift -o "$RUNNER_TEMP/pj-feedback-tests"
+          "$RUNNER_TEMP/pj-feedback-tests"
+      - name: Package native app
+        run: bash scripts/build-macos.sh
+      - name: Test workspace
+        run: cargo test --locked --workspace
+      - name: Release smoke checks
+        run: python3 scripts/smoke-release.py "dist/Portable Joy.app/Contents/MacOS/portable_joy"
+      - name: Create disk image
+        run: bash scripts/package-macos.sh
+      - uses: actions/upload-artifact@v4
+        with:
+          name: portable-joy-0.9.5-${{ matrix.os }}
+          path: |
+            dist/portable-joy-macos-*.zip
+            dist/portable-joy-*.dmg
+            dist/*.sha256
+            dist/build-size.json
+            Cargo.lock
+          if-no-files-found: error

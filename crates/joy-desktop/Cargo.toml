@@ -1,0 +1,32 @@
+[package]
+name = "portable-joy"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+joy-core = { path = "../joy-core" }
+serde.workspace = true
+serde_json.workspace = true
+
+[target.'cfg(any(windows, target_os = "macos"))'.dependencies]
+eframe = { version = "=0.36.1", default-features = false, features = ["default_fonts", "wgpu", "accesskit"] }
+sdl3 = { version = "=0.18.4", features = ["build-from-source-static"] }
+tempfile = "3"
+tray-icon = { version = "=0.24.2", default-features = false }
+[target.'cfg(windows)'.dependencies]
+libloading = "0.8"
+windows-sys = { version = "0.61", features = ["Win32_Devices_DeviceAndDriverInstallation", "Win32_Devices_Properties", "Win32_Foundation", "Win32_System_Threading", "Win32_System_Services", "Win32_Storage_FileSystem", "Win32_System_IO", "Win32_System_ProcessStatus", "Win32_Security", "Win32_UI_WindowsAndMessaging", "Win32_UI_Input_KeyboardAndMouse", "Win32_Graphics_Gdi", "Win32_System_LibraryLoader"] }
+
+[target.'cfg(target_os = "macos")'.dependencies]
+libc = "0.2"
+libloading = "0.8"
+
+[dev-dependencies]
+tempfile = "3"
+
+[build-dependencies]
+cc = "1"
+
+[[bin]]
+name = "portable_joy"
+path = "src/main.rs"

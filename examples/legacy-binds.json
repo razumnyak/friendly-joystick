@@ -1,0 +1,50 @@
+{
+    "gp2_movement": true,
+    "gp2_right_stick": true,
+    "dual_quick_mute_p1": ["RB"],
+    "dual_quick_mute_p2": ["LB"],
+    "gp2_triggers": [
+    ],
+    "gp2_buttons": [
+        "B",
+        "START"
+    ],
+    "overlay": {
+        "enabled": true,
+        "position": {"x": -1, "y": -1},
+        "scale": 1.0
+    },
+    "pygame_maps": {
+        "controller (xbox one for windows)": {
+            "lx": 0,
+            "ly": 1,
+            "rx": 2,
+            "ry": 3,
+            "lt": 4,
+            "rt": 5,
+            "invert_ly": true,
+            "invert_ry": true
+        },
+        "dualsense": {
+            "lx": 0,
+            "ly": 1,
+            "rx": 2,
+            "ry": 3,
+            "lt": 4,
+            "rt": 5,
+            "invert_ly": true,
+            "invert_ry": true,
+            "buttons": {
+                "A": 0, "B": 1, "X": 2, "Y": 3,
+                "LB": 9, "RB": 10,
+                "LS": 7, "RS": 8,
+                "START": 6, "BACK": 4,
+                "GUIDE": 15,
+                "DPAD_UP_BTN": 11,
+                "DPAD_DOWN_BTN": 12,
+                "DPAD_LEFT_BTN": 13,
+                "DPAD_RIGHT_BTN": 14
+            }   
+        }
+    }
+}
