@@ -421,7 +421,10 @@ struct App {
     universal_preview_value: i32,
 }
 impl App {
-    fn new(cc: &eframe::CreationContext<'_>) -> Self {
+    fn new(
+        cc: &eframe::CreationContext<'_>,
+        inventory: Result<crate::devices::Inventory, String>,
+    ) -> Self {
         let (draft, config_warning) = match load_config() {
             Ok(c) => (c, None),
             Err(e) => (
@@ -440,7 +443,7 @@ impl App {
         };
         crate::locale::set(prefs.russian);
         apply_theme(&cc.egui_ctx, prefs.light);
-        let (inventory, mut error) = match crate::devices::Inventory::new(true) {
+        let (inventory, mut error) = match inventory {
             Ok(i) => (Some(i), None),
             Err(e) => (None, Some(e)),
         };
@@ -2927,9 +2930,17 @@ pub fn run() -> eframe::Result {
         renderer: eframe::Renderer::Wgpu,
         ..Default::default()
     };
+    // SDL device discovery runs a nested macOS run loop during initialization.
+    // Initialize it before winit creates a window and queues window events.
+    #[cfg(target_os = "macos")]
+    let inventory = crate::devices::Inventory::new(true);
     eframe::run_native(
         "Portable Joy",
         options,
-        Box::new(|cc| Ok(Box::new(App::new(cc)))),
+        Box::new(move |cc| {
+            #[cfg(windows)]
+            let inventory = crate::devices::Inventory::new(true);
+            Ok(Box::new(App::new(cc, inventory)))
+        }),
     )
 }

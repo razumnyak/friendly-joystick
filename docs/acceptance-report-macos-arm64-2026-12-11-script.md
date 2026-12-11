@@ -59,6 +59,12 @@ Use Pass, Fail, Blocked or Open. Record separate rows for different operating sy
 | Packaging, macOS arm64 | Build and verify a local test bundle. | The app from the project script passed strict signature verification with an ad-hoc signature. The ZIP and SHA-256 are in the audit directory. | Pass | `codesign --verify --deep --strict`, `portable-joy-macos-arm64.zip.sha256` |
 | Distribution signing and notarization | Verify the distribution signature and Apple notarization. | A Developer ID signature and notarization were not tested. | Open | Local ad-hoc signature only. |
 
+## Follow-up launch check
+
+- Build: Portable Joy 0.9.5, macOS arm64. Executable UUID: `EC154FA7-9919-3FF8-B4DC-35B07FADA55E`.
+- **Pass, application launch.** The owner confirmed that the rebuilt app opened on macOS 15.3.1 after the SDL initialization change.
+- **Blocked, Bluetooth controller acceptance.** No Bluetooth controller was available for this check. Input routing, reconnect and rumble remain open.
+
 ## Release decision
 
 - Open or blocked required criteria: Windows native build, physical device tests, GUI acceptance, platform compatibility and distribution.
